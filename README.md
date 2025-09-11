@@ -1,4 +1,3 @@
-# AnA-lisis-de-Criptomonedas-con-la-API-de-Binance
 # Proyecto de Scraping y Análisis de Datos de Binance
 
 ## 📌 Descripción
