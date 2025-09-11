@@ -30,11 +30,3 @@ Este proyecto fue creado como parte de mi portfolio para ingresar al mundo IT, e
    ```bash
    git clone https://github.com/AllEndsours/Ana-lisis-de-Criptomonedas-con-la-API-de-Binance.git
    cd An-lisis-de-Criptomonedas-con-la-API-de-Binance
-
----
-
-## 🚀 Uso
-1. Clonar el repositorio:  
-   ```bash
-   git clone https://github.com/AllEndsours/An-lisis-de-Criptomonedas-con-la-API-de-Binance.git
-   cd proyecto-binance-scraping
