@@ -26,5 +26,5 @@ Se desarrolló un flujo completo que incluye:
 ## 🚀 Uso
 1. Clonar el repositorio:  
    ```bash
-   git clone https://github.com/usuario/proyecto-binance-scraping.git
+   git clone https://github.com/AllEndsours/Proyecto_Git_Hub_Scraping(BINANCE)
    cd proyecto-binance-scraping
