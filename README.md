@@ -31,20 +31,6 @@ Este proyecto fue creado como parte de mi portfolio para ingresar al mundo IT, e
    git clone https://github.com/AllEndsours/Ana-lisis-de-Criptomonedas-con-la-API-de-Binance.git
    cd An-lisis-de-Criptomonedas-con-la-API-de-Binance
 
-Instalar las dependencias:
-Ejecuta el siguiente comando para instalar las librerías necesarias:
-textpip install -r requirements.txt
-
-Ejecutar el script:
-textpython crypto_comparativo.py
-
-
-Notas:
-
-El script obtendrá los últimos 30 días de datos diarios para BTCUSDT y ETHUSDT por defecto.
-Los resultados se guardarán en crypto_comparativo.csv y crypto_comparativo_analizado.csv, y se mostrarán gráficos automáticamente.
-Puedes personalizar el script editando los parámetros como symbol, interval o limit dentro del código.
-
 ---
 
 ## 🚀 Uso
